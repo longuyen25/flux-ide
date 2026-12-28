@@ -1,0 +1,30 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#20233a"/>
+      <stop offset="1" stop-color="#12131f"/>
+    </linearGradient>
+    <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7aa2f7"/>
+      <stop offset="1" stop-color="#5b7fe0"/>
+    </linearGradient>
+    <linearGradient id="s2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2ac3de"/>
+      <stop offset="1" stop-color="#1f9fba"/>
+    </linearGradient>
+    <linearGradient id="s3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ece6a"/>
+      <stop offset="1" stop-color="#78b04a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- macOS squircle background -->
+  <rect x="0" y="0" width="1024" height="1024" rx="228" fill="url(#bg)"/>
+
+  <!-- Three parallel flux streams, in motion (nods to side-by-side sessions) -->
+  <g fill="none" stroke-width="72" stroke-linecap="round">
+    <path d="M336 208 C 232 380, 440 500, 336 668 C 284 752, 336 816, 336 816" stroke="url(#s1)"/>
+    <path d="M512 208 C 616 380, 408 500, 512 668 C 564 752, 512 816, 512 816" stroke="url(#s2)"/>
+    <path d="M688 208 C 584 380, 792 500, 688 668 C 636 752, 688 816, 688 816" stroke="url(#s3)"/>
+  </g>
+</svg>
